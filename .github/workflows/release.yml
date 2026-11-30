@@ -40,7 +40,7 @@ jobs:
       contents: write # attach the builds to the release
       id-token: write # Google Play (Workload Identity Federation) and Pages
       pages: write # publish the web app
-    uses: SilverNETGroupSGGW/Infra/.github/workflows/flutter-release.yml@439f7140e4339b0fc867704f0500c30dc5deaccb # v3.0.0
+    uses: SilverNETGroupSGGW/Infra/.github/workflows/flutter-release.yml@13bad245de949cd5c28a3b62a4cb5297de4fe5a2 # v3.0.0
     # Store IDs come from apps.yaml in Infra
     with:
       artifact-prefix: sggw-days
