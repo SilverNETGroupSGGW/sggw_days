@@ -44,8 +44,6 @@ jobs:
     # Store IDs come from apps.yaml in Infra
     with:
       artifact-prefix: sggw-days
-      # Also on Firebase Hosting through firebase.yml.
-      web-hosting: pages
       publish-track: ${{ inputs.track }}
       publish-platforms: ${{ inputs.platforms }}
     secrets:
